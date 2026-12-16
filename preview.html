@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elidet Bordon · Comp Preview</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #EDEAE4; font-family: Montserrat, Arial, sans-serif; color: #1B1B1B; }
+  header { padding: 28px 32px 8px; display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 16px; }
+  h1 { font-weight: 500; font-size: 24px; margin: 0; }
+  p { margin: 4px 0 0; color: #5E5E5E; font-size: 14px; }
+  .links a { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #1B1B1B; margin-left: 20px; text-decoration: none; border-bottom: 1px solid #C2A874; padding-bottom: 3px; font-weight: 600; }
+  .stage { display: flex; gap: 32px; padding: 24px 32px 48px; align-items: flex-start; overflow-x: auto; }
+  .device { flex-shrink: 0; }
+  .device span { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; color: #7A6234; font-weight: 600; }
+  .screen { background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,.15); overflow: hidden; border-radius: 10px; border: 8px solid #1B1B1B; }
+  .screen iframe { border: 0; transform-origin: 0 0; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Elidet Bordon · Home page comp</h1>
+    <p>Desktop, tablet and mobile. Scroll inside each screen. Design comp for review, not the live site.</p>
+  </div>
+  <div class="links"><a href="index.html">Open full site</a><a href="styleguide.html">Design system</a></div>
+</header>
+<div class="stage">
+  <div class="device"><span>Desktop · 1440</span><div class="screen" style="width:720px;height:900px"><iframe src="index.html" title="Desktop view" style="width:1440px;height:1800px;transform:scale(.5)"></iframe></div></div>
+  <div class="device"><span>Tablet · 768</span><div class="screen" style="width:461px;height:900px"><iframe src="index.html" title="Tablet view" style="width:768px;height:1500px;transform:scale(.6)"></iframe></div></div>
+  <div class="device"><span>Mobile · 390</span><div class="screen" style="width:312px;height:900px;border-radius:28px"><iframe src="index.html" title="Mobile view" style="width:390px;height:1125px;transform:scale(.8)"></iframe></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elidet Bordon · Design System</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .sg h2 { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--gray-300); }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: var(--space-3); }
+  .swatch div { height: 110px; border: 1px solid var(--gray-300); }
+  .swatch p { font-size: var(--fs-small); margin: 8px 0 0; line-height: 1.4; }
+  .swatch code { color: var(--gray-700); }
+  .type-row { display: grid; grid-template-columns: 200px 1fr; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 1px solid var(--gray-300); align-items: baseline; }
+  .type-row small { color: var(--gray-700); font-size: 0.8rem; line-height: 1.4; }
+  .row { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+  .gd { background: var(--gold-tint); padding: var(--space-4); border-left: 2px solid var(--gold); }
+  .gd table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .gd td, .gd th { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--gray-300); vertical-align: top; }
+  .gd th { font-family: var(--font-head); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+  @media (max-width: 640px) { .type-row { grid-template-columns: 1fr; gap: 6px; } .gd { padding: var(--space-3); overflow-x: auto; } }
+</style>
+</head>
+<body>
+<div class="comp-ribbon">Design system v0.1 · For review</div>
+<main class="section sg">
+  <div class="container">
+    <span class="eyebrow">Elidet Bordon · Branding + Marketing</span>
+    <h1>Design System</h1>
+    <p class="lead">The building blocks for every page. Built to be recreated in GoDaddy Website Builder: one theme font pair, four brand colors, and a short list of reusable sections.</p>
+    <p><a class="link-arrow" href="preview.html">See it on desktop, tablet &amp; mobile</a></p>
+
+    <h2>Color</h2>
+    <p>Kept from Elidet's current brand. Gold is the accent only. For gold text on white, use Deep Gold so it passes WCAG AA contrast.</p>
+    <div class="swatches">
+      <div class="swatch"><div style="background:#C2A874"></div><p><strong>Gold</strong><br><code>#C2A874</code><br>Accents, lines, buttons on dark</p></div>
+      <div class="swatch"><div style="background:#7A6234"></div><p><strong>Deep Gold</strong><br><code>#7A6234</code><br>Gold text on white</p></div>
+      <div class="swatch"><div style="background:#F5EFE3"></div><p><strong>Gold Tint</strong><br><code>#F5EFE3</code><br>Soft section background</p></div>
+      <div class="swatch"><div style="background:#1B1B1B"></div><p><strong>Ink</strong><br><code>#1B1B1B</code><br>Text, dark sections, primary button</p></div>
+      <div class="swatch"><div style="background:#5E5E5E"></div><p><strong>Gray 700</strong><br><code>#5E5E5E</code><br>Secondary text</p></div>
+      <div class="swatch"><div style="background:#F2F2F2"></div><p><strong>Gray 100</strong><br><code>#F2F2F2</code><br>Light sections</p></div>
+      <div class="swatch"><div style="background:#FFFFFF"></div><p><strong>White</strong><br><code>#FFFFFF</code><br>Page background</p></div>
+    </div>
+
+    <h2>Typography</h2>
+    <p>Modern sans only. Montserrat for headings and buttons, Lato for reading. The gold script logo is the only decorative type.</p>
+    <div class="type-row"><small>Display / H1<br>Montserrat 500 · 40–72px</small><h1 style="margin:0">Let's tell your story.</h1></div>
+    <div class="type-row"><small>H2<br>Montserrat 500 · 30–44px</small><h2 style="margin:0;border:0;padding:0">Design people remember.</h2></div>
+    <div class="type-row"><small>H3<br>Montserrat 600 · 20–24px</small><h3 style="margin:0">Branding &amp; Rebrands</h3></div>
+    <div class="type-row"><small>Eyebrow<br>Montserrat 600 · 12px · caps</small><span class="eyebrow" style="margin:0">Selected work</span></div>
+    <div class="type-row"><small>Lead<br>Lato 400 · 18–21px</small><p class="lead" style="margin:0">I design brands, magazines and marketing materials that help businesses show up clearly.</p></div>
+    <div class="type-row"><small>Body<br>Lato 400 · 16–17px</small><p style="margin:0">From logo and color palette to messaging, a cohesive brand with a rollout plan your team can actually use.</p></div>
+
+    <h2>Buttons &amp; links</h2>
+    <div class="row"><a class="btn btn--primary" href="#">Book a discovery call</a><a class="btn btn--ghost" href="#">See the work</a><a class="link-arrow" href="#">View full portfolio</a></div>
+    <div class="row section--ink" style="padding:var(--space-4);margin-top:var(--space-3)"><a class="btn btn--gold" href="#">Read the case study</a><a class="btn btn--ghost" href="#">Secondary on dark</a></div>
+
+    <h2>Components</h2>
+    <div class="services-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <article class="service-card"><span class="num">01</span><h3>Service card</h3><p>Short description, two lines max.</p><div class="price">Label<strong>Starting at $750</strong></div></article>
+      <figure class="testimonial" style="margin:0;border:1px solid var(--gray-300);border-top:2px solid var(--gold)"><span class="placeholder-flag">Placeholder quote</span><blockquote>Testimonial card with quote, name and title.</blockquote><figcaption><strong>Client Name</strong>Title, Company</figcaption></figure>
+      <div class="stat" style="align-self:center"><strong>Stat block</strong><span>One proof point with a short explanation</span></div>
+    </div>
+
+    <h2>Spacing &amp; breakpoints</h2>
+    <p>Section padding 112px desktop / 72px tablet / 48px mobile. Max content width 1200px.</p>
+    <div class="gd"><table>
+      <tr><th>Breakpoint</th><th>Width</th><th>Layout</th></tr>
+      <tr><td>Desktop</td><td>1025px+</td><td>Full nav, 4-up services, 3-up work</td></tr>
+      <tr><td>Tablet</td><td>641–1024px</td><td>Menu button below 900px, 2-up grids, stacked contact</td></tr>
+      <tr><td>Mobile</td><td>≤ 640px</td><td>Single column, full-width buttons, 48px tap targets</td></tr>
+    </table></div>
+
+    <h2>GoDaddy build map</h2>
+    <p>How each piece becomes a native GoDaddy Website Builder section, so Elidet can edit everything herself.</p>
+    <div class="gd"><table>
+      <tr><th>Comp section</th><th>GoDaddy section</th><th>Notes</th></tr>
+      <tr><td>Theme</td><td>Theme → Fonts &amp; Colors</td><td>Pick Montserrat / Lato (or closest in her font list); accent color #C2A874</td></tr>
+      <tr><td>Header</td><td>Header (logo left, nav right)</td><td>Remove "More"; add "Book a discovery call" button</td></tr>
+      <tr><td>Hero</td><td>Header with image or "About" section, image right</td><td>Headline, lead, 2 buttons</td></tr>
+      <tr><td>Services</td><td>Content / Menu section, 4 items</td><td>"Starting at" prices, link to Services</td></tr>
+      <tr><td>Selected work</td><td>Content + Photo Gallery</td><td>Feature Yoli, then 3 tiles</td></tr>
+      <tr><td>Proof stats</td><td>Content section, 3 columns</td><td>Short text only</td></tr>
+      <tr><td>About</td><td>About section, image left</td><td>Link to My Story page</td></tr>
+      <tr><td>Testimonials</td><td>Testimonials section</td><td>Placeholders until real quotes arrive</td></tr>
+      <tr><td>Partners</td><td>Logo / Photo Gallery (small)</td><td>One-color logo files</td></tr>
+      <tr><td>Contact</td><td>Contact Us (form)</td><td>Name, Email, Project type, Budget, Message</td></tr>
+      <tr><td>Newsletter</td><td>Subscribe section / Email Marketing</td><td>GoDaddy email marketing</td></tr>
+      <tr><td>Footer + cookies</td><td>Footer + Settings → Cookie banner &amp; Privacy</td><td>Built-in copyright year; privacy policy page</td></tr>
+    </table></div>
+  </div>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="padding-top:0"><span>© <span class="js-year">2026</span> Elidet Reyes Bordon · Powered by Elidet</span><span>Design system v0.1</span></div></div></footer>
+<script>document.querySelectorAll('.js-year').forEach(e=>e.textContent=new Date().getFullYear())</script>
+</body>
+</html>
